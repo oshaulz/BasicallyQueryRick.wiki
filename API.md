@@ -7,5 +7,5 @@ Request all user data (not recommended): `https://basiclyqr.xyz/api/user/query/a
 Request data from the ID of a location: `https://basiclyqr.xyz/api/user/query/<id>`   
 Request data from specific user ID: `https://basiclyqr.xyz/api/user/<id>`   
 ## Finding Location data   
-Request all location data (not recommended): ``https://basiclyqr.xyz/api/location/query/all`   
+Request all location data (not recommended): `https://basiclyqr.xyz/api/location/query/all`   
 Request location data by ID: ``https://basiclyqr.xyz/api/location/query/<id>`   
