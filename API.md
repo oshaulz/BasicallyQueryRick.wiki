@@ -1,6 +1,11 @@
 # API
+All API data is in JSON
 ## URL Syntax
 For redirecting with tracking you must use `https://basiclyqr.xyz/go/<id>`
-## Finding data
-Request all user data (not reccomended): `https://basiclyqr.xyz/api/query/all`
-Find data from the ID of a location: `https://basiclyqr.xyz/api/query/<id>`
+## Finding user data
+Request all user data (not recommended): `https://basiclyqr.xyz/api/user/query/all`
+Request data from the ID of a location: `https://basiclyqr.xyz/api/user/query/<id>`   
+Request data from specific user ID: `https://basiclyqr.xyz/api/user/<id>`  
+## Finding Location data
+Request all location data (not recommended): ``https://basiclyqr.xyz/api/location/query/all`
+Request location data by ID: ``https://basiclyqr.xyz/api/location/query/<id>`
