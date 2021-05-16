@@ -8,4 +8,4 @@ Request data from the ID of a location: `https://basiclyqr.xyz/api/user/query/<i
 Request data from specific user ID: `https://basiclyqr.xyz/api/user/<id>`   
 ## Finding Location data   
 Request all location data (not recommended): `https://basiclyqr.xyz/api/location/query/all`   
-Request location data by ID: ``https://basiclyqr.xyz/api/location/query/<id>`   
+Request location data by ID: `https://basiclyqr.xyz/api/location/query/<id>`   
